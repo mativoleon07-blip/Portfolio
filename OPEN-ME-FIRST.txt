@@ -1,0 +1,16 @@
+COFFEE & CREAM PORTFOLIO
+
+This is the redesigned project. Open this folder's index.html, not the old Portfolio-main/leon-mativo-portfolio folder.
+
+On Kali: right-click index.html and open it in your browser, or run: python3 -m http.server 8000
+Then visit http://localhost:8000
+
+The Skills section now contains the interactive technology periodic table and a details panel on the right.
+
+
+PROFILE CARD NOTE:
+The hero portrait is now presented as a gently swinging hanging ID card. The image inside is still the existing illustrated placeholder; replace assets/portrait.svg with your own portrait photo later (or update the image src in index.html).
+
+
+PROJECTS SECTION:
+The Projects section is now a text-only periodic-table-inspired tile showcase for Calyx AI, CampusDesk, HR Management System and Echo. No project screenshots or GitHub links are included; repository links can be added when supplied.
